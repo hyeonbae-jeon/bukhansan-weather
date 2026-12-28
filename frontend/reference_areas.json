@@ -5,9 +5,9 @@
     "lon": 127.0089,
     "grid": "60_128",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -0.8,
-      "humidity": 73.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 2.3,
+      "humidity": 36.0,
       "rain1h": 0.0,
       "pty": 0,
       "wind": 2.5
@@ -19,9 +19,9 @@
     "lon": 127.0165,
     "grid": "60_128",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -0.8,
-      "humidity": 73.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 2.3,
+      "humidity": 36.0,
       "rain1h": 0.0,
       "pty": 0,
       "wind": 2.5
@@ -33,12 +33,12 @@
     "lon": 127.0122,
     "grid": "60_129",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -2.0,
-      "humidity": 89.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 0.6,
+      "humidity": 40.0,
       "rain1h": 0.0,
       "pty": 0,
-      "wind": 3.4
+      "wind": 3.7
     }
   },
   {
@@ -47,9 +47,9 @@
     "lon": 126.9611,
     "grid": "60_128",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -0.8,
-      "humidity": 73.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 2.3,
+      "humidity": 36.0,
       "rain1h": 0.0,
       "pty": 0,
       "wind": 2.5
@@ -61,9 +61,9 @@
     "lon": 126.9706,
     "grid": "60_128",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -0.8,
-      "humidity": 73.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 2.3,
+      "humidity": 36.0,
       "rain1h": 0.0,
       "pty": 0,
       "wind": 2.5
@@ -75,12 +75,12 @@
     "lon": 126.9317,
     "grid": "59_128",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -3.5,
-      "humidity": 87.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 2.3,
+      "humidity": 34.0,
       "rain1h": 0.0,
       "pty": 0,
-      "wind": 0.2
+      "wind": 1.9
     }
   },
   {
@@ -89,12 +89,12 @@
     "lon": 126.9296,
     "grid": "59_128",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -3.5,
-      "humidity": 87.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 2.3,
+      "humidity": 34.0,
       "rain1h": 0.0,
       "pty": 0,
-      "wind": 0.2
+      "wind": 1.9
     }
   },
   {
@@ -103,12 +103,12 @@
     "lon": 126.9615,
     "grid": "60_129",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -2.0,
-      "humidity": 89.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 0.6,
+      "humidity": 40.0,
       "rain1h": 0.0,
       "pty": 0,
-      "wind": 3.4
+      "wind": 3.7
     }
   },
   {
@@ -117,12 +117,12 @@
     "lon": 126.9515,
     "grid": "59_129",
     "obs": {
-      "baseDateTime": "20261228 0800",
-      "temp": -3.5,
-      "humidity": 87.0,
+      "baseDateTime": "20261228 1400",
+      "temp": 2.3,
+      "humidity": 34.0,
       "rain1h": 0.0,
       "pty": 0,
-      "wind": 0.2
+      "wind": 1.9
     }
   }
 ]
